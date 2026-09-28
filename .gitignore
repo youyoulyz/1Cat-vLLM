@@ -254,6 +254,12 @@ csrc/cpu/cpu_attn_dispatch_generated.h
 flash-attention-v100/build/
 flash-attention-v100/*.so
 flash-attention-v100/*.egg-info/
+# Root-level copy of the same package, bundled in-tree by the editable build.
+flash_attn_v100/
+
+# Host shims generated on demand by tools/rebuild-sm70-v100.sh.
+# See SM70_VLLM_V100_ENV_BUILD_LOG_20260928.md.
+.build-shims/
 
 # Local agent state and benchmark artifacts.
 .serena/
